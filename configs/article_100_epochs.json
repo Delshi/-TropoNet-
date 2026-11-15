@@ -1,0 +1,42 @@
+{
+  "widths": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "blocks_per_stage": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "density": "0.1",
+  "epochs": 100,
+  "batch_size": 128,
+  "validation_batch_size": 128,
+  "validation_size": 5000,
+  "split_seed": 1729,
+  "seed": 1,
+  "lr": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.0,
+  "checkpoint_interval": 100,
+  "diagnostics_interval": 50,
+  "threads": 2,
+  "deterministic": true,
+  "gpu_limit_gib": 24.0,
+  "memory_limit_gib": 20.0,
+  "reserve_gib": 4.0,
+  "free_ram_gib": 8.0,
+  "lr_min_ratio": 0.1,
+  "calibration_batches": 8,
+  "srigl_delta": 100,
+  "srigl_alpha": 0.3,
+  "srigl_gamma_sal": 0.3,
+  "srigl_end_fraction": 0.75
+}

@@ -1,0 +1,41 @@
+THIRD-PARTY NOTICES
+
+1. SRigL policy adaptation
+
+Mike Lasby, Anna Golubeva, Utku Evci, Mihai Nica and Yani A. Ioannou.
+Dynamic Sparse Training with Structured Sparsity. ICLR 2024.
+https://arxiv.org/abs/2305.02299v4
+
+Upstream: https://github.com/calgaryml/condensed-sparsity
+Pinned revision: 3052bb8bd708918576df4e6e66f273e37c960b24
+Copyright 2023 Mike Lasby. MIT License.
+The complete upstream license is included in licenses/SRigL-MIT.txt.
+
+troponet/reference/srigl.py contains the adapted ERK, constant-fan-in and
+rewiring functions. troponet/sparse/packed_srigl.py integrates the policy with
+packed parameters. The per-neuron survivor cap ranks weight magnitudes,
+correcting the upstream boolean-sort implementation. The experiment uses
+matched initialization and a shared Adam recipe, rather than reproducing
+the upstream initialization, training schedule or published accuracy.
+
+The upstream CIFAR ResNet code credits:
+https://github.com/kuangliu/pytorch-cifar/blob/master/models/resnet.py
+This attribution does not imply endorsement by the upstream authors.
+
+2. Dependencies
+
+PyTorch, NumPy, tqdm and their dependencies are installed separately and keep
+their own licenses. NVIDIA cuSPARSE and CUDA are loaded from the installed
+PyTorch wheel. No CUDA binary or additional CUDA license grant is included.
+
+3. Data
+
+CIFAR-10 is distributed separately:
+https://www.cs.toronto.edu/~kriz/cifar.html
+No images, dataset archives, trained weights or experimental logs are
+distributed in this source package.
+
+4. Original research code
+
+The original research code is covered by the root LICENSE. That license
+does not replace the third-party licenses identified above.
